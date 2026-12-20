@@ -6951,7 +6951,7 @@ WCS Coverage Request	WCS কভারেজ অনুরোধ
 We	বু
 Weather	আবহাওয়া
 Weather and climate data from dynamical.org (NOAA GFS, GEFS and HRRR, ECMWF, DWD ICON…) as Zarr stores: open a dataset, pick a variable and its time steps, and add it.	dynamical.org (NOAA GFS, GEFS ও HRRR, ECMWF, DWD ICON…) থেকে Zarr store আকারে আবহাওয়া ও জলবায়ুর ডেটা: dataset খুলুন, variable ও তার time step বেছে যোগ করুন।
-Web Map	ওয়েব ম্যাপ
+Web Map	ওয়েব মানচিত্র
 Web\nData	ওয়েব\nডেটা
 Web\nMap	ওয়েব\nমানচিত্র
 Web Basemaps	ওয়েব basemap
