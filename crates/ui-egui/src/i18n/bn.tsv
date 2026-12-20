@@ -671,7 +671,7 @@ asset	asset
 Assets	Asset-সমূহ
 Assign Escape	Escape নির্ধারণ করুন
 Assign to selected annotation	নির্বাচিত টীকায় নির্ধারণ করুন
-Assistant	সহকারী
+Assistant	Assistant
 Assistant has full access	Assistant-এর পূর্ণ অ্যাক্সেস আছে
 Assistant settings	Assistant-এর সেটিংস
 Assistant: full access	Assistant: পূর্ণ অ্যাক্সেস
@@ -5289,7 +5289,7 @@ Share the selected layer's names as a place-search locator.	নির্বা�
 Share the selected layer's symbology as a MapLibre style.	নির্বাচিত layer-এর symbology MapLibre style হিসেবে শেয়ার করুন।
 Share Web Layer	ওয়েব লেয়ার শেয়ার করুন
 Share Web Link Chart	ওয়েব লিংক চার্ট শেয়ার করুন
-Share Web Map	ওয়েব ম্যাপ শেয়ার করুন
+Share Web Map	ওয়েব মানচিত্র শেয়ার করুন
 Share Web Scene	ওয়েব scene শেয়ার করুন
 Shared	শেয়ার করা
 Shared Items	শেয়ার করা item
